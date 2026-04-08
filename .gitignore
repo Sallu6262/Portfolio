@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+*.jpeg
+*.jpg
+*.png
+*.gif
+node_modules/
+.env
