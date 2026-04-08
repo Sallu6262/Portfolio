@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Salman Javed — Product Designer</title>
+    <meta name="description" content="Product Designer & Systems Thinker from Peshawar, Pakistan. Building MDCatemy — redefining MDCAT preparation.">
+    <meta property="og:title" content="Muhammad Salman Javed — Product Designer">
+    <meta property="og:description" content="I see problems in everything. I design solutions for most. I build some.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursor-follower"></div>
+
+    <!-- Grain Noise Overlay -->
+    <div class="noise" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <nav id="nav">
+        <div class="nav-logo">MSJ</div>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#work">Work</a>
+            <a href="#stack">Stack</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="nav-status">
+            <span class="status-pulse"></span>
+            <span>Building MDCatemy</span>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════ HERO -->
+    <section id="hero">
+        <canvas id="particles"></canvas>
+        <div class="hero-content">
+            <div class="hero-eyebrow reveal-instant">
+                <span class="mono">001</span>
+                <span class="divider">—</span>
+                <span>Product Designer & Systems Thinker</span>
+            </div>
+            <h1 class="hero-name" id="hero-name" data-text="Muhammad Salman Javed">
+                Muhammad<br>Salman Javed
+            </h1>
+            <p class="hero-tagline reveal-instant delay-3">
+                I see problems in everything.<br>
+                I design solutions for most.<br>
+                <em>I build some.</em>
+            </p>
+            <div class="hero-meta reveal-instant delay-4">
+                <span class="mono">Peshawar, KPK, Pakistan</span>
+                <span class="meta-dot">·</span>
+                <span class="mono">Currently: MDCatemy</span>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-text mono">scroll</div>
+            <div class="scroll-line-wrap"><div class="scroll-line"></div></div>
+        </div>
+        <div class="hero-corner-text mono">2026</div>
+    </section>
+
+    <!-- Ticker Marquee -->
+    <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+            <span>Product Designer</span><span class="ticker-dot">✦</span>
+            <span>Systems Thinker</span><span class="ticker-dot">✦</span>
+            <span>Peshawar, Pakistan</span><span class="ticker-dot">✦</span>
+            <span>Building MDCatemy</span><span class="ticker-dot">✦</span>
+            <span>Visionary Executor</span><span class="ticker-dot">✦</span>
+            <span>EdTech Architect</span><span class="ticker-dot">✦</span>
+            <span>Product Designer</span><span class="ticker-dot">✦</span>
+            <span>Systems Thinker</span><span class="ticker-dot">✦</span>
+            <span>Peshawar, Pakistan</span><span class="ticker-dot">✦</span>
+            <span>Building MDCatemy</span><span class="ticker-dot">✦</span>
+            <span>Visionary Executor</span><span class="ticker-dot">✦</span>
+            <span>EdTech Architect</span><span class="ticker-dot">✦</span>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════ ABOUT -->
+    <section id="about">
+        <div class="container">
+            <div class="section-label reveal"><span class="mono">/ 002</span> About</div>
+            <div class="about-grid">
+                <div class="about-left">
+                    <blockquote class="about-quote reveal delay-1">
+                        "The world is full of unsolved problems<br>disguised as ordinary life."
+                    </blockquote>
+                    <p class="about-text reveal delay-2">
+                        I'm Muhammad Salman Javed — a product designer and chronic systems thinker
+                        from Peshawar. My mind is always architecting something: products that don't
+                        exist yet, experiences nobody has designed, systems that could change how
+                        people move through the world.
+                    </p>
+                    <p class="about-text reveal delay-3">
+                        I think more than I execute — not because I lack capability, but because
+                        I'm particular about what deserves to be built. Most problems get a sketch.
+                        A few get a prototype. The right ones get shipped.
+                    </p>
+                    <p class="about-text reveal delay-4">
+                        I believe the world will receive a lot from me. Not as arrogance —
+                        as a quiet, bone-deep certainty. I'm still warming up.
+                    </p>
+                </div>
+                <div class="about-right reveal delay-2">
+                    <div class="about-stats">
+                        <div class="stat">
+                            <div class="stat-number">∞</div>
+                            <div class="stat-label mono">Problems noticed daily</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">01</div>
+                            <div class="stat-label mono">Currently shipping</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">PKK</div>
+                            <div class="stat-label mono">Peshawar, Pakistan</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">∗</div>
+                            <div class="stat-label mono">More is coming</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ WORK -->
+    <section id="work">
+        <div class="container">
+            <div class="section-label reveal"><span class="mono">/ 003</span> Work</div>
+            <div class="work-header reveal delay-1">
+                <h2 class="section-title">Selected Projects</h2>
+                <p class="section-subtitle">Things I've thought about long enough to actually build.</p>
+            </div>
+
+            <!-- MDCatemy Featured -->
+            <div class="project-featured reveal delay-2">
+                <div class="project-featured-tag mono">Featured · In Development · 2026</div>
+                <div class="project-featured-grid">
+                    <div class="project-featured-content">
+                        <div class="project-number mono">Project 01</div>
+                        <h3 class="project-title">MDCatemy</h3>
+                        <p class="project-lead">Redefining MDCAT preparation in Pakistan.</p>
+                        <p class="project-desc">
+                            An online academy built not just for content delivery — but for complete,
+                            systematic transformation. MDCatemy gives MDCAT aspirants a structured
+                            3.5–4 month digital journey designed around how students actually think,
+                            learn, and break under pressure.
+                        </p>
+                        <p class="project-desc">
+                            This isn't a video course. It's a learning ecosystem. Every phase, every
+                            milestone, every resource architected into a single, coherent system.
+                            No academy in Pakistan has implemented anything like it.
+                        </p>
+                        <div class="project-chips">
+                            <span>EdTech</span>
+                            <span>Product Design</span>
+                            <span>UX Systems</span>
+                            <span>Pakistan</span>
+                        </div>
+                    </div>
+                    <div class="project-featured-visual">
+                        <div class="visual-card">
+                            <div class="visual-grid-bg"></div>
+                            <div class="visual-content">
+                                <div class="visual-title">MDCatemy</div>
+                                <div class="visual-sub mono">Learning Ecosystem</div>
+                                <div class="visual-bars">
+                                    <div class="vbar" style="--h:60%"></div>
+                                    <div class="vbar" style="--h:40%"></div>
+                                    <div class="vbar" style="--h:80%"></div>
+                                    <div class="vbar" style="--h:55%"></div>
+                                    <div class="vbar" style="--h:70%"></div>
+                                    <div class="vbar" style="--h:45%"></div>
+                                </div>
+                            </div>
+                            <div class="visual-corner mono">01/01</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grid Projects -->
+            <div class="projects-grid">
+                <div class="project-card reveal delay-1">
+                    <div class="project-card-num mono">02</div>
+                    <div class="project-card-tag mono">Vision · Unreleased</div>
+                    <h4 class="project-card-title">The Grand Educational Platform</h4>
+                    <p class="project-card-desc">
+                        A revolutionary educational platform — broader, deeper, and far more ambitious
+                        than MDCatemy. The architecture lives in my mind. The world will encounter it
+                        when it's ready.
+                    </p>
+                    <div class="project-card-footer">
+                        <span class="status-pulse-small"></span>
+                        <span class="mono">In Design Phase</span>
+                    </div>
+                </div>
+
+                <div class="project-card reveal delay-2">
+                    <div class="project-card-num mono">03</div>
+                    <div class="project-card-tag mono">Technical</div>
+                    <h4 class="project-card-title">DSA & Systems Work</h4>
+                    <p class="project-card-desc">
+                        Deep work in C++, data structures, algorithms, and OOP patterns. Systems
+                        thinking applied through code — not just writing programs, but thinking
+                        in architectures.
+                    </p>
+                    <div class="project-card-footer">
+                        <span class="chip mono">C++</span>
+                        <span class="chip mono">DSA</span>
+                        <span class="chip mono">OOP</span>
+                    </div>
+                </div>
+
+                <div class="project-card reveal delay-3">
+                    <div class="project-card-num mono">04</div>
+                    <div class="project-card-tag mono">Data</div>
+                    <h4 class="project-card-title">Data Analysis Projects</h4>
+                    <p class="project-card-desc">
+                        Exploration and analysis using Python and PostgreSQL. Turning raw data into
+                        patterns that actually mean something — because the story is always in the
+                        structure.
+                    </p>
+                    <div class="project-card-footer">
+                        <span class="chip mono">Python</span>
+                        <span class="chip mono">PostgreSQL</span>
+                        <span class="chip mono">Analysis</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ STACK -->
+    <section id="stack">
+        <div class="container">
+            <div class="section-label reveal"><span class="mono">/ 004</span> Stack</div>
+            <h2 class="section-title reveal delay-1">What I work with</h2>
+            <div class="skills-grid">
+                <div class="skill-group reveal delay-1">
+                    <div class="skill-group-label mono">Languages</div>
+                    <div class="skill-list">
+                        <div class="skill-item">C++</div>
+                        <div class="skill-item">JavaScript</div>
+                        <div class="skill-item">TypeScript</div>
+                        <div class="skill-item">Python</div>
+                        <div class="skill-item">HTML &amp; CSS</div>
+                    </div>
+                </div>
+                <div class="skill-group reveal delay-2">
+                    <div class="skill-group-label mono">Concepts</div>
+                    <div class="skill-list">
+                        <div class="skill-item">Data Structures &amp; Algorithms</div>
+                        <div class="skill-item">Object-Oriented Programming</div>
+                        <div class="skill-item">Product Design</div>
+                        <div class="skill-item">UX Systems Design</div>
+                        <div class="skill-item">Data Analysis</div>
+                    </div>
+                </div>
+                <div class="skill-group reveal delay-3">
+                    <div class="skill-group-label mono">Tools &amp; Databases</div>
+                    <div class="skill-list">
+                        <div class="skill-item">PostgreSQL</div>
+                        <div class="skill-item">Git &amp; GitHub</div>
+                        <div class="skill-item">Systems Thinking</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Philosophy strip -->
+            <div class="philosophy-strip reveal delay-2">
+                <div class="philosophy-line">
+                    <span class="mono accent">—</span>
+                    <span>I don't just write code. I design systems. I think in products before I think in syntax.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ CONTACT -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-label reveal"><span class="mono">/ 005</span> Contact</div>
+            <div class="contact-grid">
+                <div class="contact-left reveal delay-1">
+                    <h2 class="contact-heading">
+                        Let's talk about<br>
+                        <em>something worth<br>building.</em>
+                    </h2>
+                    <p class="contact-sub">
+                        If you have something real — a problem, a collaboration,
+                        an idea that won't let go — reach out. I'm selective about
+                        what I give my attention to. That means the things I do
+                        give attention to, I take seriously.
+                    </p>
+                </div>
+                <div class="contact-right reveal delay-2">
+                    <a href="mailto:javedsal31@gmail.com" class="contact-link">
+                        <span class="contact-link-label mono">Email</span>
+                        <span class="contact-link-value">javedsal31@gmail.com</span>
+                        <span class="contact-link-arrow">→</span>
+                    </a>
+                    <a href="https://github.com/Sallu6262" target="_blank" rel="noopener" class="contact-link">
+                        <span class="contact-link-label mono">GitHub</span>
+                        <span class="contact-link-value">Sallu6262</span>
+                        <span class="contact-link-arrow">→</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/muhammad-salman-863290317" target="_blank" rel="noopener" class="contact-link">
+                        <span class="contact-link-label mono">LinkedIn</span>
+                        <span class="contact-link-value">Muhammad Salman Javed</span>
+                        <span class="contact-link-arrow">→</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-inner">
+                <span class="mono">Muhammad Salman Javed · Peshawar, Pakistan</span>
+                <span class="mono footer-center">Designed &amp; built with intention — 2026</span>
+                <a href="https://github.com/Sallu6262" target="_blank" class="mono footer-gh">GitHub ↗</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
